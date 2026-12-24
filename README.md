@@ -1,6 +1,16 @@
-# Trail View | AWS CloudTrail olay incelemesi
+# Trail View
 
-index.html dosyasını çift tıklayarak aç. Uygulama çevrimdışı çalışır. Hesap, sunucu veya paket kurulumu gerekmez. Örnek olaylar tamamen sentetiktir.
+**AWS CloudTrail kayıtlarını çevrimdışı incelemek için tarayıcı tabanlı bir uygulama.** Tekrarlanan erişim retlerini, IAM değişikliklerini ve yönetici hesabı etkinliklerini aynı zaman çizelgesinde gösterir.
+
+[Panel dosyası](index.html) · [Sentetik kayıtlar](demo.json) · [Analiz kuralları](engine.js) · [12 test](engine.test.js)
+
+## Hızlı başlangıç
+
+**Code → Download ZIP** ile projeyi indir, arşivi çıkar ve `index.html` dosyasını tarayıcıda aç. Kurulum veya AWS hesabı gerekmez. Dosyalar tarayıcıda işlenir.
+
+| Örnek veri | Geçerli olay | Erişim reddi | Yüksek öncelikli bulgu |
+| --- | ---: | ---: | ---: |
+| 74 sentetik kayıt | 72 | 7 | 2 |
 
 ## Beş dakikalık vaka
 

@@ -1,0 +1,47 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Trail View | AWS CloudTrail</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#172d45;font:14px/1.5 'Segoe UI',sans-serif}main,header{max-width:1320px;padding:0 4%;margin:auto}
+nav{background:#10273e;color:white;padding:19px 0}header,.flex,.line{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.line,header{justify-content:space-between}
+.logo{letter-spacing:-1px;font-size:22px;font-weight:700}.logo:before{content:"◈";color:#55e4c5;margin-right:9px}small{font-size:12px;color:#526881}nav small{color:#b2c7db;margin-left:12px}
+button,select,input,textarea{background:white;color:inherit;border:1px solid #d8e1eb;border-radius:8px;padding:9px 12px;font:inherit;max-width:100%}
+button,select{cursor:pointer}button:hover,button:focus-visible{outline:2px solid #17af9e}nav button{background:#203c56;border-color:#49627a}.primary{background:#65e5cb;color:#0d3440;font-weight:600;border-color:transparent}
+h1,h2,h3,p{margin:0}h1{letter-spacing:-1px;font-size:29px}h2{font-size:17px;margin-bottom:12px}h3{font-size:15px}main{padding-top:26px;padding-bottom:50px}
+.grid,.metrics{display:grid;gap:16px;margin:18px 0;grid-template-columns:1.5fr 1fr}.metrics{grid-template-columns:repeat(4,1fr)}
+article,section,dialog{background:white;border:1px solid #dce4ed;border-radius:15px;padding:19px;min-width:0}
+article strong{display:block;font-size:30px;letter-spacing:-1px}article:nth-child(2) strong,.high{color:#b53546}article:nth-child(3) strong,.medium{color:#986007}
+#chart{display:flex;align-items:flex-end;height:160px;gap:5px;background:repeating-linear-gradient(#e9eef3 0 1px,transparent 1px 40px);margin-top:20px}
+.bar{flex:1;padding:0;border:none;background:#29b6a4;border-radius:5px 5px 0 0;min-height:2px;position:relative}.bar span{display:block;background:#ed8778;border-radius:5px 5px 0 0}.bar i{position:absolute;top:-20px;left:0;right:0;font:12px system-ui}
+#alerts{max-height:195px;overflow:auto}#alerts button{display:block;width:100%;text-align:left;margin:4px 0;border:none;background:#f5f8fb;padding:9px}
+#alerts b{display:inline-block;min-width:62px}#q{flex:1;min-width:150px}
+.scroll{overflow:auto;margin:16px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left;font-size:13px}
+th,td{padding:10px;border-bottom:1px solid #e8edf4}th{background:#f5f8fb}td button{border:0;color:#126d81;padding:2px;font-weight:600;background:transparent}tr:hover{background:#effbf9}
+#case{background:#effaf8;padding:14px;border-radius:10px;margin:12px 0;overflow-wrap:anywhere}
+dialog{width:min(760px,94vw);color:inherit}dialog::backdrop{background:#10273eb0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#10273e;color:#cff8f0;border-radius:10px;padding:15px}
+textarea{width:100%}details{margin-top:15px;overflow-wrap:anywhere}summary{cursor:pointer}#meta{overflow-wrap:anywhere}#error{color:#ad193a}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}nav small{display:none}section,article{padding:12px}}
+</style>
+<nav><header><div class="logo">Trail View <small>AWS CloudTrail · Yerel inceleme</small></div>
+<div class="flex"><button id="demoBtn">Örneğe dön</button><button id="open">JSON ekle</button><input hidden multiple id="files" type="file" accept=".json"><button class="primary" id="save">Raporu indir ↓</button></div></header></nav>
+<main><div class="line"><div><h1>Olay incelemesi</h1><small id="meta"></small></div>
+<label>5 dakikada tekrar eşiği <select id="threshold"><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label></div>
+<p role="alert" id="error"></p><div class="metrics" id="metrics"></div>
+<div class="grid"><section><div class="line"><h2>Olay yoğunluğu</h2><small>🟩 Diğer olaylar　🟥 Hata / ret</small></div>
+<div id="chart"></div><div class="line"><small id="begin"></small><small id="end"></small></div><small>UTC · Zaman aralığını seçmek için bir sütuna tıkla.</small></section>
+<section><h2>İncelenecek bulgular</h2><div id="alerts"></div><small>Öncelik, kural türüne bağlıdır. Bulgular insan incelemesi gerektirir.</small></section></div>
+<section><div class="line"><h2>Olay kayıtları</h2><button id="clear">Filtreleri temizle</button></div>
+<div id="case" hidden></div><div class="flex"><input id="q" type="search" placeholder="IP, kimlik, işlem veya olay ID’si ara" aria-label="Ara"><select id="service" aria-label="Servis"></select><select id="status" aria-label="Sonuç"><option value="">Tüm sonuçlar</option><option>Erişim reddi</option><option>Giriş hatası</option><option>Diğer hata</option><option>Hata kodu yok</option></select></div>
+<div class="scroll"><table><thead><tr><th>Zaman (UTC)</th><th>Servis</th><th>İşlem ↗</th><th>Kimlik</th><th>Kaynak IP</th><th>Sonuç</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="line"><small id="count"></small><div class="flex"><button id="prev">Önceki</button><button id="next">Sonraki</button></div></div></section>
+<section style="margin-top:16px"><h2>Analist notu</h2><textarea id="note" placeholder="Gözlemini ve doğrulanması gereken noktaları yaz. Not yalnızca indirdiğin rapora eklenir."></textarea>
+<small>JSON raporu görüntülenen filtreye uyan tüm sayfalardaki olay özetlerini içerir. IP ve kimlik bilgilerini paylaşmadan önce gözden geçir.</small>
+<details><summary>Dosya bilgileri ve SHA-256</summary><div id="hashes"></div></details></section>
+<p style="margin-top:14px"><small>JSON ekle seçilen dosyalarla yeni inceleme başlatır. Veriler ve notlar sayfa yenilendiğinde silinir. Üst göstergeler dosya genelini kapsar.</small></p>
+</main><dialog id="detail"><div class="line"><h2>Kaynak kayıt</h2><button id="close">Kapat</button></div><p id="origin"></p><pre id="raw"></pre></dialog>
+<script>
+/*ENGINE*/
+const sample=/*SAMPLE*/
+</script><script>
+/*UI*/
+</script></html>

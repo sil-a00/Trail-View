@@ -1,0 +1,976 @@
+{
+  "Records": [
+    {
+      "eventID": "lab-1000",
+      "eventTime": "2026-12-01T08:00:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1001",
+      "eventTime": "2026-12-01T08:01:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1002",
+      "eventTime": "2026-12-01T08:02:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1003",
+      "eventTime": "2026-12-01T08:03:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1004",
+      "eventTime": "2026-12-01T08:04:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1005",
+      "eventTime": "2026-12-01T08:05:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1006",
+      "eventTime": "2026-12-01T08:10:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "lab-1007",
+      "eventTime": "2026-12-01T08:11:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1008",
+      "eventTime": "2026-12-01T08:12:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1009",
+      "eventTime": "2026-12-01T08:13:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1010",
+      "eventTime": "2026-12-01T08:14:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1011",
+      "eventTime": "2026-12-01T08:15:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1012",
+      "eventTime": "2026-12-01T08:20:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1013",
+      "eventTime": "2026-12-01T08:21:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1014",
+      "eventTime": "2026-12-01T08:22:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1015",
+      "eventTime": "2026-12-01T08:23:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1016",
+      "eventTime": "2026-12-01T08:24:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1017",
+      "eventTime": "2026-12-01T08:25:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1018",
+      "eventTime": "2026-12-01T08:30:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1019",
+      "eventTime": "2026-12-01T08:31:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1020",
+      "eventTime": "2026-12-01T08:32:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1021",
+      "eventTime": "2026-12-01T08:33:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1022",
+      "eventTime": "2026-12-01T08:35:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.42",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "lab-1023",
+      "eventTime": "2026-12-01T08:36:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListObjectsV2",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.42",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "lab-1024",
+      "eventTime": "2026-12-01T08:37:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.42",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "lab-1025",
+      "eventTime": "2026-12-01T08:40:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "203.0.113.42",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      },
+      "requestParameters": {
+        "userName": "demo-reader",
+        "policyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+      }
+    },
+    {
+      "eventID": "lab-1026",
+      "eventTime": "2026-12-01T08:42:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1027",
+      "eventTime": "2026-12-01T08:43:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1028",
+      "eventTime": "2026-12-01T08:44:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1029",
+      "eventTime": "2026-12-01T08:45:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1030",
+      "eventTime": "2026-12-01T08:50:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1031",
+      "eventTime": "2026-12-01T08:51:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1032",
+      "eventTime": "2026-12-01T08:52:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1033",
+      "eventTime": "2026-12-01T08:53:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1034",
+      "eventTime": "2026-12-01T08:54:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "lab-1035",
+      "eventTime": "2026-12-01T08:55:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1036",
+      "eventTime": "2026-12-01T09:00:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1037",
+      "eventTime": "2026-12-01T09:01:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1038",
+      "eventTime": "2026-12-01T09:02:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1039",
+      "eventTime": "2026-12-01T09:03:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1040",
+      "eventTime": "2026-12-01T09:04:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1041",
+      "eventTime": "2026-12-01T09:05:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1042",
+      "eventTime": "2026-12-01T09:10:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1043",
+      "eventTime": "2026-12-01T09:11:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1044",
+      "eventTime": "2026-12-01T09:12:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "lab-1045",
+      "eventTime": "2026-12-01T09:13:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1046",
+      "eventTime": "2026-12-01T09:14:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1047",
+      "eventTime": "2026-12-01T09:15:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1048",
+      "eventTime": "2026-12-01T09:20:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1049",
+      "eventTime": "2026-12-01T09:21:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1050",
+      "eventTime": "2026-12-01T09:22:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1051",
+      "eventTime": "2026-12-01T09:23:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1052",
+      "eventTime": "2026-12-01T09:24:00.000Z",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "StopLogging",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      },
+      "requestParameters": {
+        "name": "training-trail"
+      }
+    },
+    {
+      "eventID": "lab-1053",
+      "eventTime": "2026-12-01T09:25:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1054",
+      "eventTime": "2026-12-01T09:30:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1055",
+      "eventTime": "2026-12-01T09:31:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1056",
+      "eventTime": "2026-12-01T09:32:00.000Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "Root",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:root"
+      },
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventID": "lab-1057",
+      "eventTime": "2026-12-01T09:33:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1058",
+      "eventTime": "2026-12-01T09:34:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1059",
+      "eventTime": "2026-12-01T09:35:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1060",
+      "eventTime": "2026-12-01T09:40:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1061",
+      "eventTime": "2026-12-01T09:41:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1062",
+      "eventTime": "2026-12-01T09:42:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1063",
+      "eventTime": "2026-12-01T09:43:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1064",
+      "eventTime": "2026-12-01T09:44:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1065",
+      "eventTime": "2026-12-01T09:45:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventID": "lab-1066",
+      "eventTime": "2026-12-01T09:50:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1067",
+      "eventTime": "2026-12-01T09:51:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1068",
+      "eventTime": "2026-12-01T09:52:00.000Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ece"
+      }
+    },
+    {
+      "eventID": "lab-1069",
+      "eventTime": "2026-12-01T09:53:00.000Z",
+      "eventSource": "lambda.amazonaws.com",
+      "eventName": "ListFunctions",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "lab-1070",
+      "eventTime": "2026-12-01T09:54:00.000Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.12",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/ali"
+      }
+    },
+    {
+      "eventID": "lab-1071",
+      "eventTime": "2026-12-01T09:55:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.13",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/sila"
+      }
+    },
+    {
+      "eventID": "lab-1001",
+      "eventTime": "2026-12-01T08:01:00.000Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "eu-central-1",
+      "sourceIPAddress": "192.0.2.11",
+      "userIdentity": {
+        "type": "IAMUser",
+        "accountId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:user/deniz"
+      }
+    },
+    {
+      "eventName": "Incomplete"
+    }
+  ]
+}

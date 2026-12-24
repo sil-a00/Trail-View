@@ -1,0 +1,5 @@
+const fs=require('node:fs')
+process.chdir(__dirname)
+const read=f=>fs.readFileSync(f,'utf8')
+const sample=JSON.stringify(read('demo.json')).replaceAll('<','\\u003c')
+fs.writeFileSync('index.html', read('layout.html').replace('/*ENGINE*/',()=>read('engine.js')).replace('/*SAMPLE*/',()=>sample).replace('/*UI*/',()=>read('ui.js')))
